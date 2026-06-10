@@ -1,0 +1,20 @@
+# .github/workflows/hello.yml 
+name: Hello World 
+  
+on: 
+  push: 
+    branches: [ main ] 
+  
+jobs: 
+  dire-bonjour: 
+    runs-on: ubuntu-latest 
+  
+    steps: 
+      - name: Afficher un message 
+        run: echo 'Bonjour depuis GitHub Actions !' 
+  
+      - name: Afficher la date 
+        run: date 
+  
+      - name: Afficher les infos du runner 
+        run: uname -a 
